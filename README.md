@@ -125,6 +125,17 @@ O principal objetivo foi desenvolver uma ferramenta automatizada que reunisse c�
 
 O projeto também teve como finalidade colocar em prática os conhecimentos adquiridos durante o curso de Excel, explorando recursos que permitem criar planilhas mais completas, organizadas e funcionais.
 
+## 🖥️ Visualização da planilha
+
+### Painel de investimentos
+![Painel de investimentos](imagens/Controle de Investimento.xlsx - Excel 29_12_2026 13_46_09.png)
+
+### Comparação entre investimentos
+![Comparação de investimentos](imagens/Controle de Investimento.xlsx - Excel 29_12_2026 13_46_13.png)
+
+
+
+
 ## ⚠️ Observação
 
 Esta planilha possui finalidade educacional e de simulação. Os resultados apresentados são estimativas baseadas nas taxas informadas ou cadastradas na tabela de apoio, não representando garantia de rentabilidade futura.
