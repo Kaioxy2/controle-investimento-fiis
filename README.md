@@ -128,12 +128,10 @@ O projeto também teve como finalidade colocar em prática os conhecimentos adqu
 ## 🖥️ Visualização da planilha
 
 ### Painel de investimentos
-
-![Painel de investimentos](imagens/Controle%20de%20Investimento.xlsx%20-%20Excel%2029_12_2026%2013_46_09.png)
+![Painel de investimentos](imagens/painel-superior.png)
 
 ### Comparação entre investimentos
-
-![Comparação de investimentos](imagens/Controle%20de%20Investimento.xlsx%20-%20Excel%2029_12_2026%2013_46_13.png)
+![Comparação de investimentos](imagens/comparacao-investimentos.png)
 
 
 
