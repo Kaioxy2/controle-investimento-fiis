@@ -128,11 +128,12 @@ O projeto também teve como finalidade colocar em prática os conhecimentos adqu
 ## 🖥️ Visualização da planilha
 
 ### Painel de investimentos
-![Painel de investimentos](imagens/painel-superior.png)
+
+![Painel de investimentos](./Imagens/painel-superior.png)
 
 ### Comparação entre investimentos
-![Comparação de investimentos](imagens/comparacao-investimentos.png)
 
+![Comparação de investimentos](./Imagens/comparacao-investimentos.png)
 
 
 
